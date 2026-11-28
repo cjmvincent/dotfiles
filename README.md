@@ -9,13 +9,13 @@ You can get started with host set up by running one of the following scripts app
 **macOS / Linux / WSL2:**
 
 ```bash
-git clone https://github.com/duthaho/dotfiles ~/.dotfiles && cd ~/.dotfiles && bash ./bootstrap.sh
+git clone https://github.com/cjmvincent/dotfiles ~/.dotfiles && cd ~/.dotfiles && bash ./bootstrap.sh
 ```
 
 **Windows:**
 
 ```powershell
-git clone https://github.com/duthaho/dotfiles $HOME\.dotfiles; cd $HOME\.dotfiles; powershell -ExecutionPolicy Bypass -File .\bootstrap.ps1
+git clone https://github.com/cjmvincent/dotfiles $HOME\.dotfiles; cd $HOME\.dotfiles; powershell -ExecutionPolicy Bypass -File .\bootstrap.ps1
 ```
 
 ## Disclaimer
