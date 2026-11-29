@@ -3,8 +3,7 @@
     "logo": {
         "type": "iterm",
         "source": "~/.config/fastfetch/images/hiroandbaymax.png",
-        "width": 30,
-        "height": 18,
+        "width": 20,
         "preserveAspectRatio": true,
         "color": {
             "1": "black",
@@ -18,8 +17,9 @@
             "9": "default"
         },
         "padding": {
-            "top": 1,
-            "left": 2
+            "top": 2,
+            "left": 3,
+            "right": 2
         }
     },
     "display": {
@@ -30,20 +30,25 @@
     },
     "modules": [
         "break",
+        // "break",
+        // {
+        //     "type": "title"
+        // },
+        "break",
         {
             "type": "custom",
             "format": "┌─────────────────────────────────────────────────────────────┐",
             "outputColor": "red"
         },
-        {
-            "type": "custom",
-            "key": "󰇅 Hardware",
-            "keyColor": "green",
-            "outputColor": "white"
-        },
+        // {
+        //     "type": "custom",
+        //     "key": "󰇅 Hardware",
+        //     "keyColor": "green",
+        //     "outputColor": "white"
+        // },
         {
             "type": "host",
-            "key": "│ ├╴   Host",
+            "key": "   Machine",
             "keyColor": "green",
             "outputColor": "white"
         },
@@ -51,13 +56,13 @@
             "type": "command",
             "shell": "/bin/sh",
             "text": "hostname -s",
-            "key": "│ ├╴   Hostname",
+            "key": "   Hostname",
             "keyColor": "green",
             "outputColor": "white"
         },
         {
             "type": "cpu",
-            "key": "│ ├╴   CPU",
+            "key": "   CPU",
             "showPeCoreCount": true,
             "format": "{1}",
             "keyColor": "green",
@@ -65,81 +70,81 @@
         },
         {
             "type": "gpu",
-            "key": "│ ├╴ 󰢮  GPU",
+            "key": " 󰢮  GPU",
             "keyColor": "green",
             "outputColor": "white",
             "format": "{name} ({core-count}) @ {frequency}"
         },
         {
             "type": "disk",
-            "key": "│ ├╴   Disk",
+            "key": "   Disk",
             "keyColor": "green",
             "outputColor": "white",
             "format": "{size-used} / {size-total} ({size-percentage})"
         },
         {
             "type": "memory",
-            "key": "│ ├╴   Memory",
+            "key": "   Memory",
             "keyColor": "green",
             "outputColor": "white",
             "format": "{used} / {total} ({percentage})"
         },
-        {
-            "type": "display",
-            "key": "│ ├╴ 󰍹  Display",
-            "keyColor": "green",
-            "outputColor": "white"
-        },
         // {
-        //     "type": "keyboard",
-        //     "key": "│ ├╴   Keyboard",
+        //     "type": "display",
+        //     "key": " 󰍹  Display",
         //     "keyColor": "green",
         //     "outputColor": "white"
-        // },
         {
             "type": "command",
             "shell": "/bin/sh",
-            "text": "ioreg -p IOUSB -l | grep -o -m1 -i -E 'ballzout|lesovoz|newtype36' || echo 'Built-in Keyboard'",
-            "key": "│ ├╴   Keyboard",
+            "text": "ioreg -p IOUSB -l | grep -o -m1 -i -E 'ballzout|lesovoz|newtype36'",
+            "key": "   Keyboard",
             "keyColor": "green",
             "outputColor": "white"
         },
         {
             "type": "command",
             "shell": "/bin/sh",
-            "text": "ioreg -p IOUSB -l | grep -o -m1 -i -E 'expert.?mouse.*tb.?800|kensington*|protoarc*|ballzout|newtype36' || echo 'Built-in Trackpad'",
-            "key": "│ ├╴ 󰍽  Mouse",
+            "text": "ioreg -p IOUSB -l | grep -o -m1 -i -E 'expert.?mouse.*tb.?800|kensington*|protoarc*|ballzout|newtype36'",
+            "key": " 󰍽  Mouse",
             "keyColor": "green",
             "outputColor": "white"
         },
         // {
-        //     "type": "mouse",
-        //     "key": "│ ├╴ 󰍽  Mouse",
-        //     "keyColor": "green",
+        //     "type": "custom",
+        //     "key": " Software",
+        //     "keyColor": "blue",
         //     "outputColor": "white"
         // },
         {
-            "type": "custom",
-            "key": " Software",
+            "type": "os",
+            "key": "   OS",
             "keyColor": "blue",
-            "outputColor": "white"
+            "outputColor": "white",
+            "format": "{name} {codename} {version}",
+            "condition": {
+                "system": "macOS"
+            }
         },
         {
             "type": "os",
-            "key": "│ ├╴   OS",
+            "key": "   OS",
             "keyColor": "blue",
             "outputColor": "white",
-            "format": "{name} {codename} {version}"
+            "format": "{name} {codename} {version}",
+            "condition": {
+                "system": "Linux"
+            }
         },
         {
             "type": "kernel",
-            "key": "│ ├╴   Kernel",
+            "key": "   Kernel",
             "keyColor": "blue",
             "outputColor": "white"
         },
         {
             "type": "packages",
-            "key": "│ ├╴ 󰏖  Packages",
+            "key": " 󰏖  Packages",
             "keyColor": "blue",
             "outputColor": "white"
         },
@@ -150,58 +155,38 @@
             "outputColor": "white"
         },
         {
-            "type": "lm",
-           "key": "│ ├╴   LM",
-            "keyColor": "blue",
-            "outputColor": "white"
-        },
-        {
             "type": "wm",
-            "key": "│ ├╴ 󰧨  WM",
+            "key": " 󰧨  WM",
             "keyColor": "blue",
             "outputColor": "white"
         },
-        {
-            "type": "wmtheme",
-            "key": "└ └╴ 󰉼  Theme",
-            "keyColor": "blue",
-            "outputColor": "white"
-        },
-        {
-            "type": "custom",
-            "key": " Terminal",
-            "keyColor": "black",
-            "outputColor": "white"
-        },
+        // {
+        //     "type": "custom",
+        //     "key": " Terminal",
+        //     "keyColor": "black",
+        //     "outputColor": "white"
+        // },
         {
             "type": "terminal",
-            "key": "│ ├╴   App",
+            "key": "   Terminal",
             "keyColor": "black",
             "outputColor": "white"
         },
         {
             "type": "shell",
-            "key": "│ ├╴   Shell",
-            "keyColor": "black",
-            "outputColor": "white"
-        },
-        {
-            "type": "command",
-            "shell": "/bin/sh",
-            "text": "echo 'Starship'",
-            "key": "│ ├╴ 󰉼  Prompt",
+            "key": "   Shell",
             "keyColor": "black",
             "outputColor": "white"
         },
         {
             "type": "terminalfont",
-            "key": "│ ├╴ 󰛖  Font",
+            "key": " 󰛖  Font",
             "keyColor": "black",
             "outputColor": "white"
         },
         {
             "type": "icons",
-            "key": "│ ├╴ 󰛖  Icons",
+            "key": " 󰛖  Icons",
             "keyColor": "black",
             "outputColor": "white"
         },
@@ -209,7 +194,7 @@
             "type": "command",
             "shell": "/bin/sh",
             "text": "echo 'Power Rangers'",
-            "key": "└ └╴ 󰉼  Theme",
+            "key": " 󰉼  Theme",
             "keyColor": "black",
             "outputColor": "white"
         },
@@ -221,7 +206,7 @@
         // },
         // {
         //     "type": "users",
-        //     "key": "│ ├╴   Username",
+        //     "key": "   Username",
         //     "keyColor": "yellow",
         //     "outputColor": "white",
         //     "format": "{name}"
@@ -242,7 +227,7 @@
         // },
         // {
         //     "type": "media",
-        //     "key": "│ ├╴  Playing",
+        //     "key": "  Playing",
         //     "keyColor": "magenta",
         //     "outputColor": "white"
         // },
@@ -259,7 +244,8 @@
         },
         {
             "type": "custom",
-            "format": "            {#90}󰀉  {#31}󰀉  {#32}󰀉  {#33}󰀉  {#34}󰀉  {#35}󰀉  {#36}󰀉  {#37}󰀉 "
+            //"format": "            {#90}󰀉  {#31}󰀉  {#32}󰀉  {#33}󰀉  {#34}󰀉  {#35}󰀉  {#36}󰀉  {#37}󰀉 "
+            "format": "                    {#90}󰀉  {#31}󰀉  {#32}󰀉  {#33}󰀉  {#34}󰀉  {#35}󰀉  {#37}󰀉 "
         },
         "break"
     ]
