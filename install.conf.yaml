@@ -13,6 +13,8 @@
 - link:
     ~/.bash_profile: bash_profile
     ~/.gitconfig: gitconfig
+    ~/.zshrc:
+        path: config/zsh/zshrc
     ~/.config/borders:
         path: config/borders
     ~/.config/btop:
