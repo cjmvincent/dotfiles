@@ -5,16 +5,17 @@
     ~/.config:
         force: true
         recursive: true
+
 - defaults:
     link:
         relink: true
         create: true
         force: true
+
 - link:
     ~/.bash_profile: bash_profile
     ~/.gitconfig: gitconfig
-    ~/.zshrc:
-        path: config/zsh/zshrc
+    ~/.zshrc: zshrc
     ~/.config/borders:
         path: config/borders
     ~/.config/btop:
