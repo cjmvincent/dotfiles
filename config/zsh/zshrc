@@ -11,6 +11,8 @@ if [[ -f "$HOME/.env" ]]; then
 fi
 
 # Load all of the individual files in the zsh directory
-for file in ~/.config/zsh/*.zsh(N.); do
+for file in $DOTFILES/config/zsh/*.zsh(N.); do
   source "$file"
 done
+
+unset LS_COLORS
