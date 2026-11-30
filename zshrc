@@ -3,11 +3,9 @@
 ###############################################################################
 
 if command -v tmux>/dev/null; then
+ tmux source $HOME/.dotfiles/config/tmux/tmux.conf
  [[ ! $TERM =~ screen ]] && [ -z $TMUX ] && tmux
 fi
-
-COMPLETION_WAITING_DOTS="true"
-ENABLE_CORRECTION="true"
 
 ###############################################################################
 # Oh My Zsh                                                                   #
@@ -35,11 +33,11 @@ plugins=(
   zsh-syntax-highlighting
 )
 
-# if [ $(uname -s 2> /dev/null) = "Darwin" ]; then
-# 	source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-# fi
-
 source "$ZSH/oh-my-zsh.sh"
+
+# Starship
+export STARSHIP_CONFIG="$HOME/.dotfiles/config/starship/starship.toml"
+eval "$(starship init zsh)"
 
 ###############################################################################
 # Aliases                                                                     #
@@ -141,17 +139,7 @@ fssh() {
          | fzf --prompt='ssh> ' --height=40% --reverse) && ssh "$host"
 }
 
-(( ${+ZSH_HIGHLIGHT_STYLES} )) || typeset -A ZSH_HIGHLIGHT_STYLES
-ZSH_HIGHLIGHT_STYLES[path]=none
-ZSH_HIGHLIGHT_STYLES[path_prefix]=none
 
-if [ $(uname -s 2> /dev/null) = "Darwin" ]; then
-	source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-fi
-
-# Starship
-export STARSHIP_CONFIG="$HOME/.dotfiles/config/starship/starship.toml" 
-eval "$(starship init zsh)"
 
 # Yazi
 export YAZI_CONFIG_HOME="$HOME/.config/yazi"
