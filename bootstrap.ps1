@@ -36,7 +36,7 @@ if (-not (Get-Command winget -ErrorAction SilentlyContinue)) {
 }
 
 ### Install winget packages
-$PackagesPath = Join-Path $DotfilesPath 'requirements\winget-packages.json'
+$PackagesPath = Join-Path $DotfilesPath 'requirements\windows\winget-packages.json'
 if (-not (Test-Path $PackagesPath)) {
     Write-Host "winget package list not found at $PackagesPath" -ForegroundColor Red
     exit 1
