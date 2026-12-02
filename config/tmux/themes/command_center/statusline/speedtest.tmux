@@ -14,11 +14,11 @@ set -g @speedtest_detail_key 'S'
 set -g @speedtest_format '↓ #{download} ↑ #{upload} #{ping}'
 
 # Icon shown while test is running (default: ⏳)
-set -g @speedtest_icon_running '⏳'
+set -g @speedtest_icon_running '#[fg=#{@white}]⏳'
 
 # Icon shown when no result yet (default: —)
 # Set to "" (empty string) to auto-hide the plugin when idle
-set -g @speedtest_icon_idle '󰊚 '
+set -g @speedtest_icon_idle ' 󰊚 '
 
 # Timeout in seconds for each test (default: 120)
 set -g @speedtest_timeout '120'

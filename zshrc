@@ -111,9 +111,9 @@ alias ap="ansible-playbook"
 # Packages update
 if [[ "$OSTYPE" == darwin* ]]; then
   #alias update="sudo softwareupdate -i -a; brew update && brew upgrade; python3 -m pip install -U"
-  alias update="brew update && brew upgrade; python3 -m pip install -U"
+  alias update="brew update && brew upgrade -y; python3 -m pip install -U -r $HOME/.dotfiles/requirements/python/requirements.txt"
 else
-  alias update="sudo apt-get update -y && sudo apt-get upgrade -y; python3 -m pip install -U"
+  alias update="sudo apt-get update -y && sudo apt-get upgrade -y; python3 -m pip install -U -r $HOME/.dotfiles/requirements/python/requirements.txt"
 fi
 
 # Lock the screen (when going AFK)
@@ -139,8 +139,6 @@ fssh() {
          | fzf --prompt='ssh> ' --height=40% --reverse) && ssh "$host"
 }
 
-
-
 # Yazi
 export YAZI_CONFIG_HOME="$HOME/.config/yazi"
 
@@ -155,5 +153,7 @@ function y() {
 
 # Created by `pipx` on 2026-10-12 23:24:23
 export PATH="$PATH:/Users/cvincent/.local/bin"
+
+source $HOME/.venv/bin/activate
 
 unset LS_COLORS
