@@ -73,7 +73,7 @@ function Invoke-Step {
 }
 
 ### Setup scripts
-#Invoke-Step 'Applying Windows settings'      'Configure-WindowsSettings.ps1'
+Invoke-Step 'Applying Windows settings'      'Configure-WindowsSettings.ps1'
 Invoke-Step 'Removing bloatware'             'Remove-Bloat.ps1'
 Invoke-Step 'Installing Windows features'    'Install-WindowsFeatures.ps1'
 Invoke-Step 'Configuring PowerShell'         'Configure-PowerShell.ps1'

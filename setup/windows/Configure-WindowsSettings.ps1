@@ -50,7 +50,8 @@ if ($compName -ne $env:COMPUTERNAME) {
 # Enable Developer Mode: Enable: 1, Disable: 0
 Set-Reg "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock" "AllowDevelopmentWithoutDevLicense" 1
 
-# (WSL is installed by Install-WindowsFeatures.ps1)
+Enable-WindowsOptionalFeature -Online -All -FeatureName "Microsoft-Windows-Subsystem-Linux" -NoRestart -WarningAction SilentlyContinue | Out-Null
+wsl --install --distribution Ubuntu
 
 ###############################################################################
 ### Privacy                                                                   #
