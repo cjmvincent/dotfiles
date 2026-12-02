@@ -90,7 +90,8 @@ Write-Host ""
 Write-Host "Running Windows Update" -ForegroundColor Cyan
 try {
     Import-Module PSWindowsUpdate
-    Install-WindowsUpdate -IgnoreUserInput -IgnoreReboot -AcceptAll
+    Get-WindowsUpdate -Category "SecurityUpdates" | Install-WindowsUpdate -AcceptAll -IgnoreReboot -IgnoreUserInput
+
 }
 catch {
     Write-Warning "  Windows Update failed: $($_.Exception.Message)"
