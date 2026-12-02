@@ -45,24 +45,25 @@ Set-ItemProperty $_ "PopupColors"          0xF0
 # Adjust opacity between 30% and 100%: 0x4C to 0xFF -or- 76 to 255
 Set-ItemProperty $_ "WindowAlpha"          0xF2
 
-# The 16 colors in the Console color well (Persisted values are in BGR).
+# The 16 colors in the Console color well. Stored as DWORD 0x00BBGGRR
+# (hex color #RRGGBB with the red and blue bytes swapped).
 # Theme: Jellybeans
-Set-ItemProperty $_ "ColorTable00"         $(Convert-ConsoleColor "#151515") # Black (0)
-Set-ItemProperty $_ "ColorTable01"         $(Convert-ConsoleColor "#8197bf") # DarkBlue (1)
-Set-ItemProperty $_ "ColorTable02"         $(Convert-ConsoleColor "#437019") # DarkGreen (2)
-Set-ItemProperty $_ "ColorTable03"         $(Convert-ConsoleColor "#556779") # DarkCyan (3)
-Set-ItemProperty $_ "ColorTable04"         $(Convert-ConsoleColor "#902020") # DarkRed (4)
-Set-ItemProperty $_ "ColorTable05"         $(Convert-ConsoleColor "#540063") # DarkMagenta (5)
-Set-ItemProperty $_ "ColorTable06"         $(Convert-ConsoleColor "#dad085") # DarkYellow (6)
-Set-ItemProperty $_ "ColorTable07"         $(Convert-ConsoleColor "#888888") # Gray (7)
-Set-ItemProperty $_ "ColorTable08"         $(Convert-ConsoleColor "#606060") # DarkGray (8)
-Set-ItemProperty $_ "ColorTable09"         $(Convert-ConsoleColor "#7697d6") # Blue (9)
-Set-ItemProperty $_ "ColorTable10"         $(Convert-ConsoleColor "#99ad6a") # Green (A)
-Set-ItemProperty $_ "ColorTable11"         $(Convert-ConsoleColor "#c6b6ee") # Cyan (B)
-Set-ItemProperty $_ "ColorTable12"         $(Convert-ConsoleColor "#cf6a4c") # Red (C)
-Set-ItemProperty $_ "ColorTable13"         $(Convert-ConsoleColor "#f0a0c0") # Magenta (D)
-Set-ItemProperty $_ "ColorTable14"         $(Convert-ConsoleColor "#fad07a") # Yellow (E)
-Set-ItemProperty $_ "ColorTable15"         $(Convert-ConsoleColor "#e8e8d3") # White (F)
+Set-ItemProperty $_ "ColorTable00"         0x00151515 # Black (0)
+Set-ItemProperty $_ "ColorTable01"         0x00BF9781 # DarkBlue (1)
+Set-ItemProperty $_ "ColorTable02"         0x00197043 # DarkGreen (2)
+Set-ItemProperty $_ "ColorTable03"         0x00796755 # DarkCyan (3)
+Set-ItemProperty $_ "ColorTable04"         0x00202090 # DarkRed (4)
+Set-ItemProperty $_ "ColorTable05"         0x00630054 # DarkMagenta (5)
+Set-ItemProperty $_ "ColorTable06"         0x0085D0DA # DarkYellow (6)
+Set-ItemProperty $_ "ColorTable07"         0x00888888 # Gray (7)
+Set-ItemProperty $_ "ColorTable08"         0x00606060 # DarkGray (8)
+Set-ItemProperty $_ "ColorTable09"         0x00D69776 # Blue (9)
+Set-ItemProperty $_ "ColorTable10"         0x006AAD99 # Green (A)
+Set-ItemProperty $_ "ColorTable11"         0x00EEB6C6 # Cyan (B)
+Set-ItemProperty $_ "ColorTable12"         0x004C6ACF # Red (C)
+Set-ItemProperty $_ "ColorTable13"         0x00C0A0F0 # Magenta (D)
+Set-ItemProperty $_ "ColorTable14"         0x007AD0FA # Yellow (E)
+Set-ItemProperty $_ "ColorTable15"         0x00D3E8E8 # White (F)
 }
 
 # Customizing PoSh syntax (only affects this session; put this block in your

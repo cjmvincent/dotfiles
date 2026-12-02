@@ -42,11 +42,3 @@ foreach ($cap in $capabilities) {
         Write-Warning "  Failed to install ${cap}: $($_.Exception.Message)"
     }
 }
-
-##############################################################################
-###												WINDOWS SUBSYSTEMS FOR LINUX										 ###
-##############################################################################
-if (!(Get-Command wsl -CommandType Application -ErrorAction Ignore)) {
-	Write-Verbose -Message "Installing Windows SubSystems for Linux..."
-	Start-Process -FilePath "PowerShell" -ArgumentList "wsl", "--install" -Verb RunAs -Wait -WindowStyle Hidden
-}
