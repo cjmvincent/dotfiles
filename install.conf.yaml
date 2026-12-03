@@ -38,9 +38,9 @@
         path: config/skhd
     ~/.config/starship:
         path: config/starship
-    ~/.config/tmux/tmux.conf
-        path config/tmux/tmux.conf
-    ~/.config/tmux/themes
+    ~/.config/tmux/tmux.conf:
+        path: config/tmux/tmux.conf
+    ~/.config/tmux/themes:
         path: config/tmux/themes
     ~/.config/yabai:
         path: config/yabai
