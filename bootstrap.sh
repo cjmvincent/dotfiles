@@ -208,7 +208,7 @@ if [[ -f "$REQS/python/requirements.txt" ]]; then
   echo
   echo "Installing Python packages"
   echo
-  VENV="${XDG_DATA_HOME:-$HOME/.local/share}/dotfiles-venv"
+  VENV="${XDG_DATA_HOME:-$HOME/.venv"
   python3 -m venv "$VENV"
   "$VENV/bin/python" -m pip install --upgrade pip
   "$VENV/bin/python" -m pip install -r "$REQS/python/requirements.txt"
