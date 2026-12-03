@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 rm ~/.zshrc ~/.zprofile ~/.zlogin ~/.zlogout ~/.zsh_history 2>/dev/null
-cat << 'EOF' > ~/.zshenv
+cat <<'EOF' >~/.zshenv
 export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
 EOF
@@ -12,12 +12,12 @@ if ! command -v nvim >/dev/null 2>&1; then
   echo "Installing Neovim"
   echo
   case "${OS:-}" in
-    macos)
-      brew install neovim
-      ;;
-    linux|wsl)
-      sudo apt-get install -y neovim
-      ;;
+  macos)
+    brew install neovim
+    ;;
+  linux | wsl)
+    sudo apt-get install -y neovim
+    ;;
   esac
 fi
 
@@ -27,7 +27,7 @@ if [[ ! -d "${ZSH:-$HOME/.oh-my-zsh}" ]]; then
   echo "Installing Oh My Zsh (non-interactive)…"
   echo
   export RUNZSH=no CHSH=no KEEP_ZSHRC=yes
-  /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended
+  /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" ""
 else
   echo
   echo "Oh My Zsh already installed. Updating…"
@@ -44,12 +44,12 @@ if ! command -v fzf >/dev/null 2>&1; then
   echo "Installing fzf"
   echo
   case "${OS:-}" in
-    macos)
-      brew install fzf
-      ;;
-    linux|wsl)
-      sudo apt-get install -y fzf
-      ;;
+  macos)
+    brew install fzf
+    ;;
+  linux | wsl)
+    sudo apt-get install -y fzf
+    ;;
   esac
 fi
 
@@ -88,12 +88,12 @@ if ! command -v starship >/dev/null 2>&1; then
   echo "Installing Starship"
   echo
   case "${OS:-}" in
-    macos)
-      brew install starship
-      ;;
-    linux|wsl)
-      sudo apt-get install -y starship
-      ;;
+  macos)
+    brew install starship
+    ;;
+  linux | wsl)
+    sudo apt-get install -y starship
+    ;;
   esac
 fi
 
