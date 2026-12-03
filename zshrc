@@ -16,9 +16,6 @@ export ZSH="$HOME/.oh-my-zsh"
 # update automatically without asking
 zstyle ':omz:update' mode auto
 
-export STARSHIP_CONFIG="$HOME/.dotfiles/config/starship/starship.toml" 
-eval "$(starship init zsh)"
-
 COMPLETION_WAITING_DOTS="true"
 ENABLE_CORRECTION="true"
 (( ${+ZSH_HIGHLIGHT_STYLES} )) || typeset -A ZSH_HIGHLIGHT_STYLES
