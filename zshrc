@@ -101,6 +101,9 @@ alias dc="docker-compose"
 # Open working directory in vscode
 alias code="code ."
 
+# Open a file in Excel, somtimes I don't wanna open Finder lol 
+alias excel="open -a \"Microsoft Excel\""
+
 # Shortcut for running Ansible playbooks as sudo
 alias sap="sudo ansible-playbook"
 alias ap="ansible-playbook"
