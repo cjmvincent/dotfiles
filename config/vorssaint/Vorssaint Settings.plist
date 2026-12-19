@@ -32,6 +32,8 @@
 		<array/>
 		<key>autoCheckUpdates</key>
 		<true/>
+		<key>autoQuitDockApps</key>
+		<array/>
 		<key>autoQuitEnabled</key>
 		<true/>
 		<key>autoQuitExceptions</key>
@@ -47,6 +49,8 @@
 		<true/>
 		<key>brightnessControlEnabled</key>
 		<false/>
+		<key>brightnessDisplayNames</key>
+		<dict/>
 		<key>brightnessKeyStep</key>
 		<string>standard</string>
 		<key>brightnessKeysEnabled</key>
@@ -109,6 +113,8 @@
 		<string>control+option+command:9</string>
 		<key>clipboardHistoryShortcutEnabled</key>
 		<true/>
+		<key>clipboardHistoryShowSourceAppIcons</key>
+		<false/>
 		<key>colorPickerBareHex</key>
 		<false/>
 		<key>colorPickerFormat</key>
@@ -127,8 +133,16 @@
 		<false/>
 		<key>commandBarDisabledSources</key>
 		<string></string>
+		<key>commandBarEmojiApprovedShortcut</key>
+		<string></string>
+		<key>commandBarEmojiShortcut</key>
+		<string>control+command:49</string>
+		<key>commandBarEmojiShortcutEnabled</key>
+		<false/>
 		<key>commandBarEmojiSkinTone</key>
 		<string></string>
+		<key>commandBarEmojiTileSize</key>
+		<string>medium</string>
 		<key>commandBarFileIgnores</key>
 		<string></string>
 		<key>commandBarHidden</key>
@@ -141,6 +155,12 @@
 		<string>option:49</string>
 		<key>commandBarShortcutEnabled</key>
 		<false/>
+		<key>ddcVolumeMaximum</key>
+		<integer>100</integer>
+		<key>ddcVolumeMinimum</key>
+		<integer>0</integer>
+		<key>ddcVolumeStep</key>
+		<real>6.25</real>
 		<key>defaultDurationMinutes</key>
 		<integer>0</integer>
 		<key>dimScreenOnLidClose</key>
@@ -158,6 +178,10 @@
 		<key>displayBrightnessIncreaseShortcut</key>
 		<string>shift+command:24</string>
 		<key>displayBrightnessShortcutsEnabled</key>
+		<false/>
+		<key>displayVolumeEnabled</key>
+		<false/>
+		<key>displayVolumeKeysEnabled</key>
 		<false/>
 		<key>dockClickCycleWindows</key>
 		<true/>
@@ -196,7 +220,7 @@
 		<key>featureAvailable.audioPriority</key>
 		<false/>
 		<key>featureAvailable.autoQuit</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.bluetoothSleep</key>
 		<false/>
 		<key>featureAvailable.brightness</key>
@@ -218,7 +242,7 @@
 		<key>featureAvailable.diskImageInstaller</key>
 		<false/>
 		<key>featureAvailable.dockClick</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.dockPreview</key>
 		<true/>
 		<key>featureAvailable.extraBrightness</key>
@@ -227,12 +251,14 @@
 		<false/>
 		<key>featureAvailable.finderCutPaste</key>
 		<true/>
+		<key>featureAvailable.finderNewFile</key>
+		<false/>
 		<key>featureAvailable.finderRename</key>
 		<false/>
 		<key>featureAvailable.focusFollowsMouse</key>
 		<false/>
 		<key>featureAvailable.homebrew</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.keepAwake</key>
 		<true/>
 		<key>featureAvailable.keyboardDebounce</key>
@@ -248,7 +274,7 @@
 		<key>featureAvailable.middleClick</key>
 		<false/>
 		<key>featureAvailable.mixer</key>
-		<false/>
+		<true/>
 		<key>featureAvailable.monitorCPU</key>
 		<true/>
 		<key>featureAvailable.monitorDisk</key>
@@ -305,6 +331,8 @@
 		<true/>
 		<key>featureAvailable.quickToggles</key>
 		<false/>
+		<key>featureAvailable.quitApps</key>
+		<false/>
 		<key>featureAvailable.quitWindowProtection</key>
 		<false/>
 		<key>featureAvailable.radialMenu</key>
@@ -316,19 +344,23 @@
 		<key>featureAvailable.screenRecorder</key>
 		<false/>
 		<key>featureAvailable.screenshot</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.scrollHorizontal</key>
 		<false/>
 		<key>featureAvailable.scrollInverter</key>
 		<false/>
-		<key>featureAvailable.shelf</key>
+		<key>featureAvailable.scrollSpeed</key>
 		<false/>
+		<key>featureAvailable.scrollZoom</key>
+		<false/>
+		<key>featureAvailable.shelf</key>
+		<true/>
 		<key>featureAvailable.smoothScroll</key>
 		<false/>
 		<key>featureAvailable.soundOutputSwitcher</key>
 		<false/>
 		<key>featureAvailable.spacesOrder</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.superKey</key>
 		<false/>
 		<key>featureAvailable.switcher</key>
@@ -342,15 +374,23 @@
 		<key>featureAvailable.wallpaper</key>
 		<false/>
 		<key>featureAvailable.windowLayout</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.windowMaximizer</key>
-		<true/>
+		<false/>
 		<key>featuresOnboardingVersion</key>
 		<integer>4</integer>
 		<key>finderCutPasteEnabled</key>
 		<true/>
 		<key>finderCutPasteShowHUD</key>
 		<true/>
+		<key>finderNewFileCustomItems</key>
+		<string>[]</string>
+		<key>finderNewFileEnabled</key>
+		<false/>
+		<key>finderNewFileItems</key>
+		<string></string>
+		<key>finderNewFileKinds</key>
+		<string>txt,md,docx,xlsx,pptx</string>
 		<key>finderPasteImageAsFile</key>
 		<false/>
 		<key>finderRenameEnabled</key>
@@ -395,6 +435,8 @@
 		<integer>5</integer>
 		<key>keepAwakePauseWhenLocked</key>
 		<true/>
+		<key>keepAwakePowerDisconnectDelaySeconds</key>
+		<integer>0</integer>
 		<key>keepAwakeRightClickToggle</key>
 		<false/>
 		<key>keepAwakeRunningAppBundleIDs</key>
@@ -428,7 +470,7 @@
 		<key>killProcessSortBy</key>
 		<string>cpu</string>
 		<key>lastUpdateIntroVersion</key>
-		<string>3.4.2</string>
+		<string>3.4.6</string>
 		<key>launchAtLoginWanted</key>
 		<true/>
 		<key>linearScrollEnabled</key>
@@ -571,6 +613,8 @@
 		<integer>70</integer>
 		<key>menuBarUsageBarNormalColor</key>
 		<string>#64D2FF</string>
+		<key>micMuteFollowCallApps</key>
+		<false/>
 		<key>micMuteMenuBarIndicator</key>
 		<true/>
 		<key>micMuteShortcut</key>
@@ -741,6 +785,8 @@
 		<true/>
 		<key>notchAgentsCopilot</key>
 		<true/>
+		<key>notchAgentsCursor</key>
+		<true/>
 		<key>notchAgentsDailyBudget</key>
 		<real>0.0</real>
 		<key>notchAgentsEnabled</key>
@@ -779,10 +825,14 @@
 		<false/>
 		<key>notchCalendarCountdown</key>
 		<false/>
+		<key>notchCalendarCountdownLead</key>
+		<integer>60</integer>
 		<key>notchCalendarEnabled</key>
 		<true/>
 		<key>notchCalendarExcluded</key>
 		<array/>
+		<key>notchCalendarJoinButton</key>
+		<false/>
 		<key>notchCalendarTimeLeft</key>
 		<false/>
 		<key>notchCalendarWeekNumbers</key>
@@ -806,7 +856,9 @@
 		<key>notchClipboardWindow</key>
 		<true/>
 		<key>notchCloseDelay</key>
-		<real>0.17999999999999999</real>
+		<real>0.59999999999999998</real>
+		<key>notchCloseOnPointerExit</key>
+		<true/>
 		<key>notchCommandBar</key>
 		<true/>
 		<key>notchCommandBarStyle</key>
@@ -814,7 +866,7 @@
 		<key>notchControlOrder</key>
 		<string></string>
 		<key>notchCoversMenus</key>
-		<true/>
+		<false/>
 		<key>notchCustomHeight</key>
 		<real>260</real>
 		<key>notchCustomWidth</key>
@@ -824,7 +876,7 @@
 		<key>notchDisplay</key>
 		<string>all</string>
 		<key>notchDownloadsEnabled</key>
-		<true/>
+		<false/>
 		<key>notchDragReveal</key>
 		<true/>
 		<key>notchEnabled</key>
@@ -834,9 +886,9 @@
 		<key>notchHapticFeedback</key>
 		<true/>
 		<key>notchHiddenControls</key>
-		<string>calendar,commandBar,keepAwake,keyboardLight,microphone,panel,recording,scratchpad,screenshot,speedTest,timer</string>
+		<string>calendar,commandBar,keepAwake,keyboardLight,microphone,mixer,panel,recording,scratchpad,screenshot,speedTest,timer,volume</string>
 		<key>notchHiddenModules</key>
-		<string>captures,notifications,watch</string>
+		<string>captures,downloads,notifications,watch</string>
 		<key>notchHiddenShowsActivity</key>
 		<false/>
 		<key>notchHideInCaptures</key>
@@ -857,24 +909,28 @@
 		<real>0.25</real>
 		<key>notchHoverExpands</key>
 		<true/>
+		<key>notchHoverInFullscreen</key>
+		<false/>
 		<key>notchIdleContent</key>
-		<string>music</string>
+		<string>none</string>
 		<key>notchIncludeOtherPlayers</key>
-		<true/>
+		<false/>
 		<key>notchInputSource</key>
-		<true/>
+		<false/>
 		<key>notchKeepAwakeActivity</key>
 		<false/>
 		<key>notchKeyboardLight</key>
 		<true/>
 		<key>notchKeyboardLightControlHidden</key>
 		<true/>
+		<key>notchLevelBelow</key>
+		<false/>
 		<key>notchLiquidGlassEnabled</key>
 		<false/>
 		<key>notchLiveEqualizer</key>
 		<false/>
 		<key>notchLockScreen</key>
-		<true/>
+		<false/>
 		<key>notchLockSounds</key>
 		<true/>
 		<key>notchLowBatteryEarly</key>
@@ -888,7 +944,7 @@
 		<key>notchLowBatteryTint</key>
 		<false/>
 		<key>notchLyricsEnabled</key>
-		<true/>
+		<false/>
 		<key>notchLyricsOnline</key>
 		<false/>
 		<key>notchMascotEnabled</key>
@@ -915,10 +971,12 @@
 		<string></string>
 		<key>notchMusicActivity</key>
 		<false/>
+		<key>notchMusicShowVolume</key>
+		<false/>
 		<key>notchNotificationsEnabled</key>
 		<false/>
 		<key>notchOpenOnHover</key>
-		<true/>
+		<false/>
 		<key>notchOpensActivity</key>
 		<true/>
 		<key>notchOutlineEnabled</key>
@@ -936,28 +994,32 @@
 		<key>notchPreferredPlayer</key>
 		<string></string>
 		<key>notchQueueEnabled</key>
-		<true/>
+		<false/>
 		<key>notchQuickAccessLayout</key>
 		<data>
-		eyJidXR0b25zIjpbeyJhY3Rpb25JRCI6Im11c2ljIiwiaWQiOiIwMDAwMDAw
-		MC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDUiLCJsYWJlbCI6IiIsInNp
-		ZGUiOiJib3R0b20ifSx7ImFjdGlvbklEIjoic2V0dGluZ3MiLCJpZCI6Ijc0
-		QUVENTE3LTNGMDktNDJBOS04MDRBLTA5RDcyMjUwODhGOSIsImxhYmVsIjoi
-		Iiwic2lkZSI6ImxlZnQifSx7ImFjdGlvbklEIjoiZXhwbG9yZSIsImlkIjoi
-		MDAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIiwibGFiZWwi
-		OiIiLCJzaWRlIjoibGVmdCJ9LHsiYWN0aW9uSUQiOiJzeXN0ZW0iLCJpZCI6
-		IkM2MTFEQTMyLUFDMDktNENGOC05QUFGLTAxQjI0MEZGNTIxOCIsImxhYmVs
-		IjoiIiwic2lkZSI6ImJvdHRvbSJ9LHsiYWN0aW9uSUQiOiJjYWxlbmRhciIs
-		ImlkIjoiQTAxRTQ3MzctQzY2Ri00NzRBLUE0RjMtNjE3MkM5MUVENzQ2Iiwi
-		bGFiZWwiOiIiLCJzaWRlIjoiYm90dG9tIn0seyJhY3Rpb25JRCI6ImNvbnRy
-		b2wua2VlcEF3YWtlIiwiaWQiOiIzOEVEMTk1MS1BQkFELTQ4NzctODE1Ni04
-		MTBCRDZDNTU5MTkiLCJsYWJlbCI6IiIsInNpZGUiOiJyaWdodCJ9LHsiYWN0
-		aW9uSUQiOiJjb250cm9sLnNwZWVkVGVzdCIsImlkIjoiMDEzQ0I2MEItQTEy
-		NC00NkZFLTg5QzQtOUY1RDM4OEM0MzU5IiwibGFiZWwiOiIiLCJzaWRlIjoi
-		cmlnaHQifV0sInZlcnNpb24iOjF9
+		eyJidXR0b25zIjpbeyJhY3Rpb25JRCI6InNldHRpbmdzIiwiaWQiOiI3NEFF
+		RDUxNy0zRjA5LTQyQTktODA0QS0wOUQ3MjI1MDg4RjkiLCJsYWJlbCI6IiIs
+		InNpZGUiOiJsZWZ0In0seyJhY3Rpb25JRCI6ImNvbnRyb2wua2VlcEF3YWtl
+		IiwiaWQiOiIzOEVEMTk1MS1BQkFELTQ4NzctODE1Ni04MTBCRDZDNTU5MTki
+		LCJsYWJlbCI6IiIsInNpZGUiOiJyaWdodCJ9LHsiYWN0aW9uSUQiOiJjb250
+		cm9scyIsImlkIjoiM0Q4OEM0MDItRDRGRC00QTNFLUJFQzYtQjlCNzkxNTE4
+		MUQ5IiwibGFiZWwiOiIiLCJzaWRlIjoibGVmdCJ9LHsiYWN0aW9uSUQiOiJl
+		eHBsb3JlIiwiaWQiOiIxREM3MkMzMS0yRjY4LTQ1RDAtQTYyMC01OTQ1QzI4
+		NDYwQjQiLCJsYWJlbCI6IiIsInNpZGUiOiJsZWZ0In0seyJhY3Rpb25JRCI6
+		ImNvbnRyb2wubWl4ZXIiLCJpZCI6IjBERTk0NEEyLTk0RUUtNDE4NC05REEz
+		LUUzMUY3QTQ5MDc0MyIsImxhYmVsIjoiIiwic2lkZSI6InJpZ2h0In0seyJh
+		Y3Rpb25JRCI6ImNvbnRyb2wuc3BlZWRUZXN0IiwiaWQiOiI5NTU4OEQ0NC00
+		QkJDLTRFNDgtQThDQS1GQTBDNkY5NzREMUEiLCJsYWJlbCI6IiIsInNpZGUi
+		OiJyaWdodCJ9XSwidmVyc2lvbiI6MX0=
 		</data>
 		<key>notchQuickPanel</key>
 		<true/>
+		<key>notchRestingGlass</key>
+		<false/>
+		<key>notchRestingGlassFrost</key>
+		<real>1</real>
+		<key>notchRestingGlassTint</key>
+		<real>0.34999999999999998</real>
 		<key>notchReturnHome</key>
 		<true/>
 		<key>notchScratchpad</key>
@@ -977,7 +1039,7 @@
 		<key>notchSilhouette</key>
 		<string>notch</string>
 		<key>notchSize</key>
-		<string>custom</string>
+		<string>compact</string>
 		<key>notchTimerEnabled</key>
 		<true/>
 		<key>notchTimerMinutes</key>
@@ -1042,6 +1104,8 @@
 		<true/>
 		<key>panelControlShelf</key>
 		<true/>
+		<key>panelControlSmoothScroll</key>
+		<true/>
 		<key>panelControlSpacesOrder</key>
 		<true/>
 		<key>panelControlSuperKey</key>
@@ -1085,6 +1149,8 @@
 		<key>panelToggleKeyboardLight</key>
 		<true/>
 		<key>panelToggleLockScreen</key>
+		<true/>
+		<key>panelToggleQuitAllApps</key>
 		<true/>
 		<key>panelToggleScreenSaver</key>
 		<true/>
@@ -1130,6 +1196,10 @@
 		<true/>
 		<key>pastePlainShortcut</key>
 		<string>option+shift+command:9</string>
+		<key>pinchZoomEnabled</key>
+		<false/>
+		<key>pinchZoomModifier</key>
+		<string>control</string>
 		<key>pointerDisplayEnabled</key>
 		<false/>
 		<key>pointerDisplayShortcut</key>
@@ -1143,6 +1213,19 @@
 		<key>quickLauncherShortcut</key>
 		<string>control+command:9</string>
 		<key>quickLauncherShortcutEnabled</key>
+		<false/>
+		<key>quitAppsExceptFrontShortcut</key>
+		<string>control+option+command:31</string>
+		<key>quitAppsExceptFrontShortcutEnabled</key>
+		<false/>
+		<key>quitAppsKeptApps</key>
+		<array>
+			<string>com.apple.finder</string>
+			<string>com.apple.mobilephone</string>
+		</array>
+		<key>quitAppsShortcut</key>
+		<string>control+option+command:12</string>
+		<key>quitAppsShortcutEnabled</key>
 		<false/>
 		<key>quitProtectionCloseDoubleIntervalMs</key>
 		<real>600</real>
@@ -1243,6 +1326,12 @@
 		<false/>
 		<key>screenOCRShowCaptureMenuOnShortcut</key>
 		<true/>
+		<key>screenQRShortcut</key>
+		<string>control+option+command:11</string>
+		<key>screenQRShortcutEnabled</key>
+		<false/>
+		<key>screenQRShowCaptureMenuOnShortcut</key>
+		<false/>
 		<key>screenshotAddToShelf</key>
 		<false/>
 		<key>screenshotAnnotationShadows</key>
@@ -1254,6 +1343,8 @@
 		<key>screenshotClipboardShortcut</key>
 		<string>control+option+command:35</string>
 		<key>screenshotClipboardShortcutEnabled</key>
+		<false/>
+		<key>screenshotCopyImageOnly</key>
 		<false/>
 		<key>screenshotCopyToClipboard</key>
 		<false/>
@@ -1323,6 +1414,14 @@
 		<true/>
 		<key>screenshotSaveSubfolder</key>
 		<string></string>
+		<key>screenshotScrollingAutoScroll</key>
+		<false/>
+		<key>screenshotScrollingShortcut</key>
+		<string>control+option+shift+command:21</string>
+		<key>screenshotScrollingShortcutEnabled</key>
+		<false/>
+		<key>screenshotScrollingShowCaptureMenuOnShortcut</key>
+		<true/>
 		<key>screenshotSharingEnabled</key>
 		<true/>
 		<key>screenshotShortcut</key>
@@ -1350,7 +1449,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"rotation":0,"color":"white","size":0.3,"opacity":0.4,"text":"","anchor":"bottomTrailing","kind":"none"}</string>
+		<string>{"kind":"none","opacity":0.4,"anchor":"bottomTrailing","rotation":0,"color":"white","text":"","size":0.3}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
@@ -1361,6 +1460,14 @@
 		<array/>
 		<key>scrollInverterHorizontalEnabled</key>
 		<false/>
+		<key>scrollSpeedEnabled</key>
+		<false/>
+		<key>scrollSpeedExceptions</key>
+		<array/>
+		<key>scrollSpeedModifier</key>
+		<string>option</string>
+		<key>scrollSpeedMultiplier</key>
+		<integer>3</integer>
 		<key>shelfAutomaticExclusions</key>
 		<array/>
 		<key>shelfClearOnClose</key>
@@ -1373,10 +1480,14 @@
 		<true/>
 		<key>shelfEdgeDragEnabled</key>
 		<false/>
+		<key>shelfEnabled</key>
+		<true/>
 		<key>shelfRemoveAfterDrop</key>
 		<true/>
 		<key>shelfShakeToOpen</key>
 		<true/>
+		<key>shelfShiftToOpen</key>
+		<false/>
 		<key>shelfShortcut</key>
 		<string>control+option+command:2</string>
 		<key>shelfShortcutAddsFinderSelection</key>
@@ -1422,7 +1533,11 @@
 		<key>superKeySource</key>
 		<string>capsLock</string>
 		<key>supportUpdateIntroVersion</key>
-		<string>3.4.2-support</string>
+		<string>3.4.6-support</string>
+		<key>switcherAllWindowsShortcut</key>
+		<string>option:48</string>
+		<key>switcherAllWindowsShortcutEnabled</key>
+		<false/>
 		<key>switcherAppRules</key>
 		<dict/>
 		<key>switcherAppearanceDelay</key>
@@ -1434,6 +1549,8 @@
 		<key>switcherEnabled</key>
 		<true/>
 		<key>switcherIconRowMode</key>
+		<false/>
+		<key>switcherIgnoreHoverSelection</key>
 		<false/>
 		<key>switcherInstantSelection</key>
 		<false/>
@@ -1460,7 +1577,7 @@
 		<key>switcherShowWindowlessFinder</key>
 		<true/>
 		<key>switcherSimpleMode</key>
-		<false/>
+		<true/>
 		<key>switcherTakeOverSystemShortcuts</key>
 		<false/>
 		<key>switcherTreatHiddenAppsLikeMinimized</key>
@@ -1474,6 +1591,8 @@
 		<key>textSnippetsEnabled</key>
 		<false/>
 		<key>uninstallerCommandBarEnabled</key>
+		<false/>
+		<key>uninstallerWatchesTrash</key>
 		<false/>
 		<key>updateHighlightsSeenVersion</key>
 		<string>3.4.0</string>
@@ -1518,6 +1637,8 @@
 		<key>windowEdgeSnapDisabledZones</key>
 		<string></string>
 		<key>windowEdgeSnapEnabled</key>
+		<false/>
+		<key>windowEdgeSnapRestoreOnDrag</key>
 		<false/>
 		<key>windowEdgeSnapZoneActions</key>
 		<string></string>
@@ -1629,9 +1750,11 @@
 		<array/>
 		<key>windowPreviewExcludedApps</key>
 		<array/>
+		<key>windowReserveStageManagerSpace</key>
+		<false/>
 	</dict>
 	<key>vorssaintBackupAppVersion</key>
-	<string>3.4.2</string>
+	<string>3.4.6</string>
 	<key>vorssaintBackupVersion</key>
 	<integer>1</integer>
 </dict>
