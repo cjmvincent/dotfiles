@@ -28,7 +28,7 @@ source-file $HOME/.config/tmux/themes/command_center/statusline/mode_indicator.t
 #source-file $HOME/.config/tmux/themes/command_center/statusline/speedtest.tmux
 
 set -g status "on"
-set -g status-justify "right"
+set -g status-justify "absolute-centre"
 
 set -g status-style "fg=#82aaff,bg=#{@gray}"
 
