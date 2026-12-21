@@ -38,18 +38,22 @@ set -g status-right-length "100"
 set -g status-left-style NONE
 set -g status-right-style NONE
 
-set -g status-left "#[fg=#{@gray},bg=#{@blue},bold] #U@#H#{?#{pane_ssh_port},:#{pane_ssh_port},} #{tmux_mode_indicator}"
+set -g status-left "#[fg=#{@gray},bg=#{@blue},bold] #U@#H#{?#{pane_ssh_port},:#{pane_ssh_port},} "
 #set -g status-right "#[fg=#{@backg},bg=#{@backg},nobold,nounderscore,noitalics]#[fg=#82aaff,bg=#{@backg}]#[fg=#3b4261,bg=#{@backg},nobold,nounderscore,noitalics]#[fg=#82aaff,bg=#3b4261]#{speedtest_result}  #[fg=#{@blue},bg=#3b4261,nobold,nounderscore,noitalics] #[fg=#{@accent},bg=#3b4261,nobold,nounderscore,noitalics]#[fg=#1b1d2b,bg=#{@accent},bold] #[bg=blue]#U#[bg=blue]@#H#{?#{pane_ssh_port},:#{pane_ssh_port},} "
 #set -g status-right "#[fg=#{@backg},bg=#{@backg},nobold,nounderscore,noitalics]#[fg=#82aaff,bg=#{@backg}]#[fg=#3b4261,bg=#{@backg},nobold,nounderscore,noitalics]#[fg=#82aaff,bg=#{@gray}] #{speedtest_result} #[fg=white,bg=#{@accent},bold] #U@#H#{?#{pane_ssh_port},:#{pane_ssh_port},} "
 #set -g status-right "#[fg=white,bg=#{@accent},bold] #U@#H#{?#{pane_ssh_port},:#{pane_ssh_port},} "
-set -g status-right ""
+set -g status-right "#{tmux_mode_indicator}"
+
+
+# Per-window accent color, cycling by window index (same logic you had)
+set -g @tabcolor "#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}}"
 
 
 setw -g window-status-activity-style "underscore,fg=#828bb8,bg=#{@backg}"
 setw -g window-status-separator ""
 setw -g window-status-style "NONE,fg=#828bb8,bg=#{@backg}"
-setw -g window-status-format "#[fg=#{@backg},bg=#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}},nobold,nounderscore,noitalics] #[fg=#1b1d2b,bg=#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}}] 󱗼  #W #F #[fg=#{@backg},bg=#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}},nobold,nounderscore,noitalics]"
-setw -g window-status-current-format "#[fg=#{@backg},bg=#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}},nobold,nounderscore,noitalics] #[fg=#1b1d2b,bg=#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}},bold] 󱗼  #W #F #[fg=#{@backg},bg=#{?#{==:#{e|m|:#{window_index},5},0},#{@yellow},#{?#{==:#{e|m|:#{window_index},5},1},#{@red},#{?#{==:#{e|m|:#{window_index},5},2},#{@green},#{?#{==:#{e|m|:#{window_index},5},3},#{@pink},#{@blue}}}}},nobold,nounderscore,noitalics] "
+setw -g window-status-format "#[fg=#{E:@tabcolor},bg=#{@gray},nobold,nounderscore,noitalics]#[fg=#1b1d2b,bg=#{E:@tabcolor}] 󱗼 #[fg=#{E:@tabcolor},bg=#{@gray}]#[fg=#828bb8,bg=#{@gray}] #W #F #[fg=#{@gray},bg=#{@gray}] "
+setw -g window-status-current-format "#[fg=#{E:@tabcolor},bg=#{@gray},nobold,nounderscore,noitalics]#[fg=#1b1d2b,bg=#{E:@tabcolor},bold] 󱗼 #[fg=#{E:@tabcolor},bg=#{@gray},nobold]#[fg=#c8d3f5,bg=#{@gray},bold] #W #F #[fg=#{@gray},bg=#{@gray},nobold] "
 
 # tmux-plugins/tmux-prefix-highlight support
 set -g @prefix_highlight_output_prefix "#[fg=#ffc777]#[bg=#{@backg}]#[fg=#{@backg}]#[bg=#ffc777]"
